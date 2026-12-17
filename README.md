@@ -24,7 +24,7 @@ The project was developed as part of the **Digital Egypt Pioneers Initiative (DE
 ## 🗺️ Project Roadmap
 
 <p align="center">
-  <img src="images/project-roadmap.png" alt="Manufacturing Downtime Analysis Roadmap" width="900">
+  <img src="images/info_graphic.png" alt="Manufacturing Downtime Analysis Roadmap" width="900">
 </p>
 
 ---
